@@ -30,3 +30,5 @@ Files stored locally in `images/` and `video/` — never hotlinked.
 
 Download URL pattern: `https://images.pexels.com/photos/{id}/pexels-photo-{id}.jpeg?auto=compress&cs=tinysrgb&w=1920`
 Pexels License: https://www.pexels.com/license/
+- photo-6077123.jpg — Pexels photo 17168254 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
+
